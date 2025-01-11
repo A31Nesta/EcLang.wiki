@@ -7,7 +7,7 @@ EcLang is a language created to store data in tree-like structures with a simple
 General features of EcLang that can be used regardless of the language are used with keywords that start with a `#`. They generally modify the way that the files are read.  
 Like with preprocessor directives in C++, they do not require a semicolon at the end but must end with a new line.
 
-- `#language <language_name>`: The compiler uses this to identify the language. It should be the first line. The language name can't contain spaces and should be written without quotation marks (").
+- `#language <language_name>`: The compiler uses this to identify the language. It should be the first line. The language name should be written without quotation marks ("). **Everything after `#language` and before a new line is interpreted as the language's name.**
 - `#include "<path/to/file>"`: During compilation, this keyword is replaced with the contents of the file included (the file gets compiled if it's not already compiled)
 - `#include-dyn "<path/to/file>"`: The compiled file stores the path to the file to include. When reading the file, the library will recursively read all dynamically included files.
 - `#register "<alias>" "<path/to/file>"`: Assigns an alias to a file path so that it can be included or referenced with just the name.
